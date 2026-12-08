@@ -65,6 +65,12 @@
     height: 100%;
 
 }
+.details{
+    display: flex;
+    flex-direction: column;
+
+}
+
 
 .details img{
     max-width: 500px;
@@ -85,12 +91,12 @@
 }
 
 
-.bunny{
+.productsdet{
     display: flex;
-    align-items: center;
     gap: 50px;
+
 }
-.dog{
+/* .dog{
     display: flex;
     align-items: center;
     gap: 50px;
@@ -105,12 +111,14 @@
     display: flex;
     align-items: center;
     gap: 50px;
+    max-width: 1500px;
+    width: 100%;
 }
 .moose{
     display: flex;
     align-items: center;
     gap: 50px;
-}
+} */
 
 .table{
     border-collapse: collapse;
@@ -120,10 +128,6 @@
     padding: 8px 12px;
 }
 
-.racoondesc{
-    max-width: 700px;
-    width: 100%;
-}
 
 .button{
     display: flex;
@@ -131,5 +135,13 @@
     gap: 5px;
 }
 .buttons button{
+    box-sizing: border-box;
+    font-size: 20px;
+    height: 35px;
+}
 
+.buttons input{
+    width: 40px;
+    text-align: center;
+    font-size: 20px;
 }
