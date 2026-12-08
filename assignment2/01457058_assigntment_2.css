@@ -1,0 +1,122 @@
+.header{
+    position: sticky;
+    height: 70px;
+    background-color: rgb(232, 186, 255);
+    z-index: 10;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.container{
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+.text{
+    margin-left: 5%;
+}
+
+.box{
+    display: flex;
+    gap: 100px;
+    flex-wrap: wrap;
+    justify-content: left;
+
+
+}
+.box h4{
+    font-size: clamp(8px, 2vw, 15px);
+}
+
+
+.box h3{
+    font-size: clamp(10px, 2.5vw, 25px);
+}
+
+.box1{
+        border: 1px solid rgb(162, 162, 162) ;
+
+  
+}
+.box2{
+        border: 1px solid rgb(162, 162, 162) ;
+   
+}
+.box3{
+        border: 1px solid rgb(162, 162, 162) ;
+
+}
+.box4{
+        border: 1px solid rgb(162, 162, 162) ;
+
+}
+.box5{
+        border: 1px solid rgb(162, 162, 162) ;
+
+}
+
+
+
+.box img{
+    max-width: 400px;
+    max-height: 400px;
+    width: 100%;
+    height: 100%;
+
+}
+
+.details img{
+    max-width: 500px;
+    max-height: 500px;
+    width: 100%;
+    height: 100%;
+}
+
+.details h2{
+    font-size:clamp(10px, 2.5vw, 50px) ;
+}
+
+.details h4{
+    font-size:clamp(10px, 2.5vw, 28px) ;
+}
+.details p{
+    font-size: clamp(8px, 2vw, 15px);
+}
+
+
+.bunny{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.dog{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.giraffe{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.racoon{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.moose{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.table{
+    border-collapse: collapse;
+}
+.table th, table td{
+    border: 1px solid black;
+    padding: 8px 12px;
+}
+
