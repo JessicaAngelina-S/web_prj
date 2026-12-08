@@ -21,7 +21,7 @@
     display: flex;
     gap: 100px;
     flex-wrap: wrap;
-    justify-content: left;
+    justify-content: space-around;
 
 
 }
@@ -68,6 +68,9 @@
 .details{
     display: flex;
     flex-direction: column;
+    margin-left: 10%;
+    margin-top: 5%;
+    /* align-items: center; */
 
 }
 
@@ -77,6 +80,8 @@
     max-height: 500px;
     width: 100%;
     height: 100%;
+    border-radius: 10px;
+    
 }
 
 .details h2{
@@ -93,8 +98,18 @@
 
 .productsdet{
     display: flex;
+    align-items: center;
     gap: 50px;
-
+    background-color: rgba(255, 205, 172, 0.773);
+    max-width: 1200px;
+    border: 4px solid rgb(164, 125, 115);
+    border-radius: 10px;
+    /* width: min(800px, 100%);
+    margin-inline: auto; */
+    
+}
+.productsdet[hidden]{
+    display: none;
 }
 /* .dog{
     display: flex;
