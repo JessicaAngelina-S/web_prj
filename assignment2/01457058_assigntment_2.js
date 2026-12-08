@@ -347,10 +347,10 @@ function setaddtocart(detailid, price) {
     updateCart();
 }
 
-setaddtocart("bunny", 200, updateBunnyTotal);
-setaddtocart("dog", 230, updatedogTotal);
-setaddtocart("giraffe", 240, updategTotal);
-setaddtocart("racoon", 190, updaterTotal);
-setaddtocart("moose", 220, updatemTotal);
+setaddtocart("bunny", 200);
+setaddtocart("dog", 230);
+setaddtocart("giraffe", 240);
+setaddtocart("racoon", 190);
+setaddtocart("moose", 220);
 
 

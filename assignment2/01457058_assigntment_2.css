@@ -143,7 +143,13 @@
 }
 .table th, table td{
     border: 1px solid black;
-    padding: 8px 12px;
+    padding: 20px;
+    text-align: center;
+
+}
+.table img{
+     width: 100px;
+     vertical-align: middle;
 }
 
 
