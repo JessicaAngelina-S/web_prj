@@ -6,6 +6,8 @@
     top: 0;
     display: flex;
     justify-content: space-between;
+    padding-right: 5%;
+    padding-left: 5%;
 }
 
 .container{
@@ -68,9 +70,9 @@
 .details{
     display: flex;
     flex-direction: column;
-    margin-left: 10%;
+    /* margin-left: 10%; */
     margin-top: 5%;
-    /* align-items: center; */
+    align-items: center;
 
 }
 
@@ -92,7 +94,7 @@
     font-size:clamp(10px, 2.5vw, 28px) ;
 }
 .details p{
-    font-size: clamp(8px, 2vw, 15px);
+    font-size: clamp(8px, 2vw, 20px);
 }
 
 
@@ -101,11 +103,12 @@
     align-items: center;
     gap: 50px;
     background-color: rgba(255, 205, 172, 0.773);
-    max-width: 1200px;
+
     border: 4px solid rgb(164, 125, 115);
     border-radius: 10px;
-    /* width: min(800px, 100%);
-    margin-inline: auto; */
+    width: min(1200px, 100%);
+    margin-inline: auto;
+    box-sizing: border-box;
     
 }
 .productsdet[hidden]{
